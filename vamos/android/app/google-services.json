@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "455911731389",
+    "project_id": "vamos-8c6f2",
+    "storage_bucket": "vamos-8c6f2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:455911731389:android:e4e4cb5e1cd634a8f007d4",
+        "android_client_info": {
+          "package_name": "com.example.vamos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWVsEK-ssgH7fJlZEkiAW0BBks5RH6_io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
